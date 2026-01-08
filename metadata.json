@@ -1,0 +1,5 @@
+{
+  "name": "Compilr - 交互式编译原理学习",
+  "description": "一个交互式的编译原理学习工作室（词法分析、语法分析、AST），配备实时可视化和 Gemini 驱动的 AI 导师。",
+  "requestFramePermissions": []
+}
